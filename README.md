@@ -27,6 +27,8 @@ No extra codecs or admin rights needed.
 License
 GPL-2.0-or-later. Built with mpv, FFmpeg, libass and other open-source libraries.
 
+------------------------------------------------------
+
 <div dir="rtl">
 
 
