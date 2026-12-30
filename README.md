@@ -1,6 +1,7 @@
 # Quick-player
 Quick and soft media player!
 
+**[⬇️ Download Quick Player](https://github.com/dantte60/Quick-player/releases/latest)**
 
 Screenshot:
 <img width="1280" height="702" alt="Screenshot" src="https://github.com/user-attachments/assets/f70f7199-3d37-492e-b37f-94c671d81eb9" />
