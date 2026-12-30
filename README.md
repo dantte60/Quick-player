@@ -5,7 +5,6 @@ Quick and soft media player!
 Screenshot:
 <img width="1280" height="702" alt="Screenshot" src="https://github.com/user-attachments/assets/f70f7199-3d37-492e-b37f-94c671d81eb9" />
 
-Quick Player
 
 A lightweight video player for Windows 10/11 (64-bit), built on mpv.
 
@@ -30,7 +29,6 @@ GPL-2.0-or-later. Built with mpv, FFmpeg, libass and other open-source libraries
 
 <div dir="rtl">
 
-# Quick Player
 
 پخش‌کننده‌ی ویدیوی سبک برای ویندوز ۱۰ و ۱۱ (۶۴ بیتی)، ساخته‌شده بر پایه‌ی mpv.
 
