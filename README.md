@@ -18,6 +18,7 @@ Features
 - Dark, light and custom themes
 - English and Persian interface
 - Optional upscaling for low-resolution video
+- Runs on systems with at least 2 GB of RAM
 - Check for updates
 
 Install
@@ -35,14 +36,15 @@ GPL-2.0-or-later. Built with mpv, FFmpeg, libass and other open-source libraries
 
 امکانات
 - پخش فرمت‌های رایج ویدیو و صدا و لینک مستقیم آنلاین
-- انتخاب زیرنویس و صدا (زیرنویس UTF-8 و ANSI)
+- انتخاب زیرنویس و صدا
 - تنظیم فونت و رنگ زیرنویس
 - پیش‌نمایش تصویر روی نوار زمان، لیست پخش و ادامه از محل قبلی
 - کلیدهای میانبر و جلو و عقب بردن با دکمه‌های کناری موس
 - تم تیره، روشن و دلخواه
 - رابط فارسی و انگلیسی
 - گزینه‌ی Upscale برای ویدیوهای کم‌کیفیت
-- بررسی نسخه‌ی جدید
+- قابل اجرا روی سیستم با حداقل 2 گیگابایت رم
+- بررسی انتشار نسخه‌ی جدید
 
 نصب
 فایل `QuickPlayer-Setup.exe` را از آخرین release دانلود و اجرا کنید.
